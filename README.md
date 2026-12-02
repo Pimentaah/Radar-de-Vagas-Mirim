@@ -1,4 +1,4 @@
-# Radar de Vagas — O mercado de tecnologia para quem está começando
+# Radar de Vagas Mirim — O mercado de tecnologia para quem está começando
 
 ## Sobre o projeto
 
