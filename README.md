@@ -2,9 +2,9 @@
 
 ## Sobre o projeto
 
-O Radar de Vagas é um projeto de análise de dados que resolvi investigar quais conhecimentos, ferramentas e competências são mais pedidos em oportunidades de entrada no mercado de tecnologia brasileiro.
+O Radar de Vagas Mirim é um projeto de análise de dados que resolvi investigar quais conhecimentos, ferramentas e competências são mais pedidos em oportunidades de entrada no mercado de tecnologia brasileiro.
 
-A ideia surgiu de uma dúvida que discuti entre colegas de faculdade e alguns professores: **o que as empresas estão procurando mais em quem está começando na área de tecnologia?**
+A ideia surgiu de uma dúvida que tive entre colegas de faculdade e alguns professores: **o que as empresas estão procurando mais em quem está começando na área de tecnologia?**
 
 A partir de uma base de anúncios de emprego, o projeto pretende identificar padrões nas vagas, analisar as competências solicitadas e transformar os resultados em informações acessíveis para estudantes e pessoas que desejam ingressar no mercado.
 
